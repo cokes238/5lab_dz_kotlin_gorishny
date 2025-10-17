@@ -5,7 +5,7 @@ class Weapon {
     var type: String = "Обычное"
 
     fun showInfo() {
-        println("=== Информация об оружии ===")
+        println("Информация об оружии")
         println("Название: $name")
         println("Урон: $damage")
         println("Прочность: $durability")
